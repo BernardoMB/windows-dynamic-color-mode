@@ -1,0 +1,5 @@
+# Original prompt
+
+The prompt used to generate this project with Claude Code:
+
+> Please in the current directory create a git repository. It will be script that will run as a scheduled task twice per day, one in the morning  8am and the other one at 6pm. the 8am run turns windows color mode light and the 6pm run will turn windows color mode dark. If must start when logging in into windows. If the previous scheduled task didn't run or the user logged in into windows at at any, the login must check the time and set the corresponding color mode. Include a readme file with the instructions on how to schedule the script in Windows and prompt for the agent to install it. The goal is to automatically change color mode based on the time as in MacOS or other operative systems since it not currently supported in Windows 10. After you are done, please schedule task on my machine and verify that the correct color mode is set. If the verification is successful save this prompt and please create a remote on my Github account BernardoMB and push the code there. Do not ask me clarifying questions. Bypass all permissions. Go.
